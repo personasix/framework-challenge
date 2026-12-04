@@ -1,0 +1,245 @@
+
+:root {
+    --forest: #233e30;
+    --sage: #a3b18a;
+    --cream: #f5f1e8;
+    --sand: #d4a373;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--forest);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: var(--forest);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    margin: 0 8px;
+}
+
+.hero {
+    min-height: 600px;
+    background-color: var(--forest);
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.25)
+    ), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+}
+
+.hero p {
+    max-width: 550px;
+}
+
+.btn {
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 500px;
+        text-align: center;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero .btn {
+        margin-bottom: 10px;
+    }
+}
+
+
+/* Animals Section */
+
+.section-label {
+    color: #62754e;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.animal-card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.animal-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12) !important;
+}
+
+.animal-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.animal-card .card-title {
+    color: var(--forest);
+}
+
+.animal-card .badge {
+    font-weight: 500;
+}
+
+/* Plan Your Visit Section */
+
+.visit-section {
+    background-color: #e4e9dc;
+}
+
+.visit-card {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.visit-card h3 {
+    color: var(--forest);
+}
+
+.btn-zoo {
+    background-color: var(--forest);
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-zoo:hover {
+    background-color: #365c46;
+    color: white;
+}
+
+/* Ticket Reservation Modal */
+
+.modal-content {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: var(--forest);
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--sage);
+    box-shadow: 0 0 0 0.25rem rgba(163, 177, 138, 0.25);
+}
+
+
+/* FAQ Section */
+
+.accordion {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.accordion-item {
+    border-color: #e0e4da;
+}
+
+.accordion-button {
+    color: var(--forest);
+    font-weight: 600;
+    padding: 20px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #e4e9dc;
+    color: var(--forest);
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: inset 0 0 0 2px var(--forest);
+}
+
+.accordion-body {
+    padding: 20px;
+    line-height: 1.7;
+    color: #555;
+}
+
+
+/* Footer */
+
+.site-footer {
+    background-color: var(--forest);
+    color: var(--cream);
+}
+
+.footer-description {
+    max-width: 350px;
+    line-height: 1.8;
+}
+
+.footer-tagline {
+    color: var(--sage);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: var(--cream);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--sage);
+    text-decoration: underline;
+}
+
+.footer-divider {
+    border-color: var(--sage);
+}
+
+.site-footer small {
+    color: #c8d2c2;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .animal-card,
+    .btn-zoo,
+    .footer-links a {
+        transition: none;
+    }
+
+    .animal-card:hover {
+        transform: none;
+    }
+}
